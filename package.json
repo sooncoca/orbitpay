@@ -1,0 +1,18 @@
+{
+  "name": "orbitpay",
+  "version": "1.0.0",
+  "description": "Verifiable Stellar payment requests and receipts for small merchants and creators",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node scripts/demo.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.3.0"
+  },
+  "type": "module"
+}
